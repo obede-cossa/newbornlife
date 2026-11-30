@@ -16,10 +16,10 @@ export function Footer() {
         </div>
         {practice && (
           <div className="text-sm text-sage-100">
-            <p className="font-semibold text-white">Contact (placeholder)</p>
+            <p className="font-semibold text-white">Contact</p>
             <p className="mt-2">{practice.contact.phone}</p>
-            <p>{practice.contact.email}</p>
-            <p>{practice.contact.hours}</p>
+            <p>{practice.contact.email} (placeholder)</p>
+            <p>{practice.contact.hours} (placeholder)</p>
           </div>
         )}
         <nav aria-label="Footer" className="flex flex-col items-start">
@@ -29,7 +29,7 @@ export function Footer() {
         </nav>
       </div>
       <p className="border-t border-white/10 px-4 pt-4 pb-24 text-center text-xs text-sage-100">
-        Concept prototype. Photography and portrait are illustrative. No clinical records or payments are handled.
+        Concept prototype. No clinical records or payments are handled.
       </p>
     </footer>
   );

@@ -55,10 +55,10 @@ Service, location and date choices are kept for the browser tab; personal detail
 ## Before any real use
 
 - The Practice View has **no sign-in**. It must not hold real client data.
-- Replace placeholder phone, email, hours and addresses in `src/services/seedData.ts`.
+- Replace the placeholder email and hours, and add addresses, in `src/services/seedData.ts`.
 - Confirm service wording, durations, emergency numbers and consent text with Sister Sally.
-- Photos, including the portrait, are hot-linked Unsplash stock images. The portrait is **not** Sister Sally.
-  Replace it with an approved photo of Sally before any public use.
+- The hero photo and Sister Sally's portrait are in `public/images/`; confirm usage rights for the hero photo.
+  The other photos are hot-linked Unsplash stock images.
 - Remove the demo view switcher (`src/components/layout/DemoSwitcher.tsx`).
 - Hosting needs a single-page-app fallback (all paths serve `index.html`).
 - Have privacy obligations (for example POPIA) reviewed.

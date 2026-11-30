@@ -10,7 +10,8 @@ export const practice: Practice = {
     name: 'Sister Sally Chuma',
     role: 'Professional nurse and midwife',
     bio: [
-      'Sister Sally qualified in 2005 and has experience across private and public hospitals in South Africa, Saudi Arabia and Bahrain.',
+      'Saletah Chuma is a mother of three, all birthed naturally under the care of a midwife.',
+      'She qualified as a Professional Nurse (General, Community Psychiatric) and Midwife in 2005. She brings experience from private and public hospitals, including Charlotte Maxeke Johannesburg Hospital and Baragwanath, and has worked in the Middle East, in Saudi Arabia and Bahrain.',
       'Her philosophy is calm, patient and culturally respectful, centred on safe natural birth.',
     ],
     quote:
@@ -19,12 +20,12 @@ export const practice: Practice = {
   },
   photos: {
     hero: {
-      src: unsplash('photo-1570657891791-e39a9d185540'),
-      alt: 'A smiling newborn resting against a parent',
+      src: '/images/mother-and-newborn.jpg',
+      alt: 'A mother resting her cheek on her sleeping newborn, wrapped in a soft cream blanket',
     },
     midwife: {
-      src: unsplash('photo-1666867540898-aaa1993ffabc'),
-      alt: 'Illustrative photo of a smiling nurse in a light blue uniform in a bright clinical space',
+      src: '/images/sister-sally.jpg',
+      alt: 'Portrait of Sister Sally Chuma, smiling, in a navy top and patterned scarf',
     },
     family: {
       src: unsplash('photo-1512094476718-4d8f19366c62'),
@@ -40,9 +41,9 @@ export const practice: Practice = {
     { id: 'locations', title: '3 Convenient Locations', detail: 'New Born Life, Genesis & Oxford Clinics' },
     { id: 'privacy', title: 'Privacy-First Booking', detail: 'No clinical records stored online' },
   ],
-  // Placeholder contact details: replace with the practice's real ones.
+  // The phone number is Sister Sally's. Email and hours are still placeholders.
   contact: {
-    phone: '+27 00 000 0000',
+    phone: '083 216 1489',
     email: 'hello@newbornlife.example',
     hours: 'Monday to Saturday, 08:00 to 17:00',
   },

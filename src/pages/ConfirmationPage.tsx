@@ -103,7 +103,7 @@ export function ConfirmationPage() {
                       <p className="mt-3 font-semibold">
                         {contact.phone} · {contact.email}
                       </p>
-                      <p className="text-slate-muted">{contact.hours} (placeholder contact details)</p>
+                      <p className="text-slate-muted">{contact.hours} (email and hours are placeholders)</p>
                       <p className="mt-3 rounded-xl bg-blush-100 p-3 text-blush-800">{urgentNote}</p>
                     </>
                   )}
